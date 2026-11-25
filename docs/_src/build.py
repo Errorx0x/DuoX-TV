@@ -7,112 +7,276 @@ SITE = "https://duox.errorx0x.com/"
 REPO = "https://github.com/errorx0x/DuoX-TV"
 APK = REPO + "/releases/latest/download/DuoX.apk"
 
-T = {
- "es": dict(
-  lang="es", path="", other="en/", other_label="English", home_prefix="",
-  title="DuoX TV — Twitch y Kick en Fire TV con multivista y VOD sincronizados",
-  desc="DuoX TV es una app gratuita para ver Twitch y Kick en Fire TV y Android TV: multivista de hasta 4 canales, VOD sincronizados por voz, búsqueda con voz, chat con QR y mando en mano.",
-  nav=[("#funciones", "Funciones"), ("#vodsync", "VODSYNC"), ("#instalar", "Instalar"), ("#faq", "Preguntas")],
-  get="Descargar APK", gh="Ver en GitHub",
-  eyebrow="Disponible en Fire TV y Android TV",
-  h1="Twitch y Kick,<br><em>juntos</em> en tu tele.",
-  sub="DuoX TV funciona en Fire TV y en Smart TV con Android TV. Mira Twitch y Kick juntos, hasta cuatro directos a la vez, VOD sincronizados y conecta Kick por QR desde tu móvil.",
-  note="Gratis · APK de 1,5 MB · Android 9 o posterior",
-  strip=["Twitch", "Kick", "Fire TV", "Android TV", "Multivista", "VOD sincronizada", "Búsqueda por voz", "Chat con QR", "Español", "English"],
-  wn_kicker="Novedades 3.2.1", wn_h="Menos interrupciones, más control",
-  wn=[("Vuelta automática al Home", "Si el directo que ves termina, DuoX no se queda congelada: te lleva de vuelta al Home automáticamente en vez de dejarte con la pantalla en negro."),
-      ("¿Sigues ahí?", "Si pasas 10 minutos sin tocar el mando estando en el Home, un aviso pequeño y discreto pregunta si sigues ahí antes de cerrarse solo."),
-      ("Panel en vivo sin parpadeos", "Se actualiza cada 20 segundos en vez de 60 y ya no salta: el orden por espectadores se mantiene y, si alguien cambia de puesto, el icono se desliza en vez de saltar de golpe.")],
-  fh="Todo lo que echabas de menos en la tele",
-  steps=[
-   ("home", "Inicio", "Tus directos, de un vistazo", "Un panel LIVE con tus canales de Twitch y Kick ordenados por espectadores y una preview en vivo del que tengas seleccionado. Sin menús: todo con el mando.", "Inicio de DuoX TV con Spreen en directo (DEDSAFIO), preview y panel LIVE con tus canales"),
-   ("multiview", "Multivista", "Hasta cuatro directos a la vez", "Mezcla Twitch y Kick en la misma pantalla. Elige qué canal suena con arriba y abajo y ajusta la calidad de cada uno sin salir del reproductor.", "Multivista de DuoX TV con Spreen y Conterstine jugando juntos en directo"),
-   ("vodsync", "VODSYNC", "Dos puntos de vista, un mismo momento", "Elige hasta cuatro VOD y DuoX TV analiza el audio en segundo plano para alinearlos justo donde los streamers hablan juntos. Con controles para alinear los vídeos y elegir qué canal se escucha.", "VODSYNC de DuoX TV con VOD de JuanSGuarnizo y Farfadox y controles de alineación"),
-   ("search", "Búsqueda", "Encuentra cualquier canal", "Teclado propio, búsqueda por voz y resultados reales de Twitch y Kick con los directos primero.", "Buscador de DuoX TV con resultados de «sp»: Spreen en directo y canales de Twitch y Kick"),
-   ("profile", "Perfiles", "Directo en vivo y todos sus VOD", "Cada canal tiene su preview del directo, los VOD con fecha y «Continuar viendo» para retomar donde lo dejaste.", "Perfil de elxokas con preview en directo y lista de VOD"),
-   ("player", "Reproductor", "Controles mínimos, todo con el mando", "Una barra fina y translúcida con iconos. Calidad automática o manual, favoritos y chat con un QR para leerlo en el móvil.", "Reproductor de DuoX TV con Spreen, el panel de directos a la izquierda y la barra de controles"),
-  ],
-  stats=[("4", "canales a la vez"), ("2", "plataformas: Twitch y Kick"), ("1,5 MB", "de APK"), ("0", "servidores propios ni analítica")],
-  vs=dict(h="Mira dos streams del mismo momento, de verdad sincronizados",p="Cuando dos streamers juegan juntos, cada uno emite su propio punto de vista. VODSYNC pone los VOD lado a lado y los alinea por el audio, sin que tengas que buscar el segundo exacto.",a1="VOD sugeridos según JuanSGuarnizo en VODSYNC",c1="1 · Busca el canal y elige el VOD de referencia. Las siguientes pantallas sugieren VOD del mismo día y con título parecido.",a2="JuanSGuarnizo y Farfadox en VODSYNC",c2="2 · Abre los VOD juntos y utiliza Alinear para buscar el momento compartido. Puedes ajustar el desfase manualmente.",steps=[("Elige canales","Hasta cuatro pantallas, de Twitch o Kick."),("Sugerencias","Primero los VOD del mismo día y título parecido."),("Alineación por voz","Analiza audio corto en segundo plano y busca dónde hablan juntos."),("Ajuste manual","Si no hay voces compartidas, mueves el desfase de cada pantalla.")]),
-  dh="¿En qué dispositivos funciona?",
-  devices=[("Amazon Fire TV Stick", "Modelos con Fire OS 7 u 8, basados en Android. Probado en Fire OS 7; los modelos con Vega OS no admiten este APK."),
-           ("Smart TV con Android TV", "Modelos de Sony, TCL, Hisense, Philips o Xiaomi con Android TV o Google TV basado en Android 9 o posterior. Comprueba el sistema de tu modelo."),
-           ("Cajitas Android TV", "Cajas o dongles con Android TV 9 o posterior (API 28+) que permitan instalar archivos APK."),
-           ("NVIDIA Shield y similares", "Requiere Android TV 9 o posterior. La calidad y el número de vídeos simultáneos dependen del hardware; no se ha probado cada modelo.")],
-  ih="Instálala en un minuto",
-  isteps=[("Instala Downloader", "Desde la Appstore de tu Fire TV, busca «Downloader» e instálalo. Actívale el permiso de «apps desconocidas»."),
-          ("Escribe el código", "Ábrelo, escribe el código 7658893 en la casilla de arriba y pulsa Ir."),
-          ("Instala y disfruta", "Acepta la instalación. Desde dentro, el icono ↻ avisa de nuevas versiones y las descarga.")],
-  copy="Copiar", copied="Copiado",
-  fq=[
-   ("¿Qué es DuoX TV?", "DuoX TV es una app gratuita para Fire TV y Android TV que permite ver directos y VOD de Twitch y Kick con el mando, con multivista de hasta cuatro canales, VOD sincronizados, búsqueda por voz y chat con código QR. Está creada por errorx0x."),
-   ("¿Funciona en Amazon Fire TV Stick?", "Sí. Está pensada para Fire TV (Fire OS 7 o posterior) y funciona en Android TV 9 o posterior. Se ha probado en Fire OS 7; cuatro directos a máxima calidad pueden exceder la capacidad de un Fire TV HD, por eso la calidad se limita al usar varias pantallas."),
-   ("¿Puedo ver Twitch y Kick en la misma pantalla?", "Sí, ese es el objetivo. La multivista mezcla canales de las dos plataformas y permite elegir cuál suena."),
-   ("¿Qué es la VOD sincronizada?", "Reproduce varios VOD de streamers que hablaron juntos en el mismo momento. La app compara el audio en segundo plano para alinearlos; si no encuentra voces compartidas, empieza en la hora de inicio y puedes ajustar el desfase a mano."),
-   ("¿Necesito una cuenta?", "No para ver contenido público. Para ver tus seguidos, conecta Twitch o Kick por QR desde el móvil. En Kick, confirma el código de seis dígitos y los seguidos se cargan automáticamente. Si usabas el acceso web anterior, conecta Kick de nuevo una vez. La búsqueda de Twitch requiere conectar esa cuenta."),
-   ("¿Es oficial de Twitch, Kick o Amazon?", "No. DuoX TV es un cliente independiente y experimental, no afiliado a Twitch, Kick ni Amazon. Las marcas, nombres de canales e imágenes pertenecen a sus dueños."),
-   ("¿Cómo se actualiza?", "Dentro de la app, pulsa el icono ↻ junto al idioma: consulta la última versión publicada en GitHub y la descarga; el instalador de Android pide la confirmación final."),
-   ("¿Qué datos guarda?", "Todo queda en tu dispositivo: no hay servidor propio ni analítica. Los tokens de Twitch se guardan cifrados y puedes desconectar cada cuenta desde Cuentas."),
-  ],
-  cta_h="Pruébala en tu Fire TV", cta_p="Descarga el APK, instálala y dinos qué mejorarías.",
-  foot="DuoX TV es un cliente independiente y experimental, no afiliado a Twitch, Kick ni Amazon. Las marcas, los nombres de canales y las imágenes de las capturas pertenecen a sus respectivos titulares.",
-  made="Creada por errorx0x", privacy="Privacidad", issues="Reportar un problema",
-  install_h_code="Enlace de descarga directa",
-  dl_code_label="Código de Downloader",dl_code_hint="Escribe solo este número en Downloader y pulsa Ir.",
- ),
- "en": dict(
-  lang="en", path="en/", other="../", other_label="Español", home_prefix="../",
-  title="DuoX TV — Twitch and Kick on Fire TV with multiview and synced VODs",
-  desc="DuoX TV is a free app to watch Twitch and Kick on Fire TV and Android TV: multiview of up to 4 channels, voice-synced VODs, voice search, QR chat and full remote control.",
-  nav=[("#features", "Features"), ("#vodsync", "VODSYNC"), ("#install", "Install"), ("#faq", "FAQ")],
-  get="Download APK", gh="View on GitHub",
-  eyebrow="Available on Fire TV and Android TV",
-  h1="Twitch and Kick,<br><em>together</em> on your TV.",
-  sub="DuoX TV runs on Fire TV and on Android TV smart TVs. Watch Twitch and Kick together, up to four live streams at once, synced VODs, and connect Kick by QR from your phone.",
-  note="Free · 1.5 MB APK · Android 9 or later",
-  strip=["Twitch", "Kick", "Fire TV", "Android TV", "Multiview", "Synced VODs", "Voice search", "QR chat", "English", "Español"],
-  wn_kicker="New in 3.2.1", wn_h="Fewer interruptions, more control",
-  wn=[("Back to Home on its own", "If the stream you're watching ends, DuoX won't freeze on the last frame: it takes you back to Home automatically instead of leaving you on a black screen."),
-      ("Still there?", "After 10 minutes with no remote input on Home, a small, discreet prompt asks if you're still there before closing itself."),
-      ("A live panel that doesn't flicker", "It refreshes every 20 seconds instead of 60 and no longer jumps: the viewer-count order stays put, and when someone changes rank the icon slides instead of snapping.")],
-  fh="Everything you missed on the big screen",
-  steps=[
-   ("home-en", "Home", "Your live channels at a glance", "A LIVE panel with your Twitch and Kick channels sorted by viewers and a live preview of the one you select. No menus: everything with the remote.", "DuoX TV home with Spreen live, preview and a LIVE panel with your channels"),
-   ("multiview", "Multiview", "Up to four live streams at once", "Mix Twitch and Kick on the same screen. Pick which channel plays audio with up and down and set the quality of each one without leaving the player.", "DuoX TV multiview with Spreen and Conterstine playing together live"),
-   ("vodsync", "VODSYNC", "Two points of view, one moment", "Choose up to four VODs and DuoX TV analyzes the audio in the background to line them up right where the streamers talk together. With controls to align the videos and choose which channel plays audio.", "DuoX TV VODSYNC with JuanSGuarnizo and Farfadox VODs and alignment controls"),
-   ("search", "Search", "Find any channel", "Built-in keyboard, voice search and real Twitch and Kick results with live channels first.", "DuoX TV search for “sp”: Spreen live first, then Twitch and Kick channels"),
-   ("profile", "Profiles", "Live preview and every VOD", "Each channel has its live preview, dated VODs and “Continue watching” so you pick up where you left off.", "elxokas profile with live preview and VOD list"),
-   ("player", "Player", "Minimal controls, all with the remote", "A thin translucent bar with icons. Auto or manual quality, favorites and a QR chat you can read on your phone.", "DuoX TV player with Spreen, the live panel on the left and the control bar"),
-  ],
-  stats=[("4", "channels at once"), ("2", "platforms: Twitch and Kick"), ("1.5 MB", "APK size"), ("0", "own servers or analytics")],
-  vs=dict(h="Watch two streams of the same moment, truly in sync",p="When two streamers play together, each one broadcasts their own point of view. VODSYNC puts the VODs side by side and aligns them by audio, so you never hunt for the exact second.",a1="Suggested VODs based on JuanSGuarnizo in VODSYNC",c1="1 · Search a channel and pick the reference VOD. The next screens suggest same-day VODs with similar titles.",a2="JuanSGuarnizo and Farfadox in VODSYNC",c2="2 · Open the VODs together and use Align to find the shared moment. You can adjust the offset manually.",steps=[("Pick channels","Up to four screens, from Twitch or Kick."),("Suggestions","Same-day VODs with similar titles come first."),("Voice alignment","It analyzes short audio in the background and finds where they talk together."),("Manual fine-tune","If there are no shared voices, adjust each screen's offset by hand.")]),
-  dh="Which devices does it support?",
-  devices=[("Amazon Fire TV Stick", "Models running Android-based Fire OS 7 or 8. Tested on Fire OS 7; Vega OS models cannot run this APK."),
-           ("Android TV smart TVs", "Sony, TCL, Hisense, Philips or Xiaomi models with Android TV or Google TV based on Android 9 or later. Check your model’s operating system."),
-           ("Android TV boxes", "Boxes or dongles running Android TV 9 or later (API 28+) that allow APK installation."),
-           ("NVIDIA Shield and similar", "Requires Android TV 9 or later. Video quality and simultaneous streams depend on the hardware; not every model has been tested.")],
-  ih="Install it in a minute",
-  isteps=[("Get Downloader", "Search “Downloader” in your Fire TV Appstore and install it. Allow it to install unknown apps."),
-          ("Enter the code", "Open it, type the code 7658893 in the box at the top and press Go."),
-          ("Install and enjoy", "Accept the install. Inside the app, the ↻ icon checks for new versions and downloads them.")],
-  copy="Copy", copied="Copied",
-  fq=[
-   ("What is DuoX TV?", "DuoX TV is a free app for Fire TV and Android TV to watch Twitch and Kick live streams and VODs with a remote, featuring multiview of up to four channels, synced VODs, voice search and QR chat. It is created by errorx0x."),
-   ("Does it work on Amazon Fire TV Stick?", "Yes. It is built for Fire TV (Fire OS 7 or later) and runs on Android TV 9 or later. It has been tested on Fire OS 7; four streams at top quality can exceed what an entry-level Fire TV can decode, so quality is capped when using several screens."),
-   ("Can I watch Twitch and Kick on the same screen?", "Yes, that is the point. Multiview mixes channels from both platforms and lets you choose which one plays audio."),
-   ("What are synced VODs?", "It plays several VODs of streamers who talked together at the same moment. The app compares audio in the background to align them; if it finds no shared voices it starts at the start time and you can adjust the offset by hand."),
-   ("Do I need an account?", "Not to watch public content. Connect Twitch or Kick by QR on your phone to see your follows. For Kick, confirm the six-digit code and followed channels load automatically. If you used the old web sign-in, link Kick again once. Twitch channel search requires connecting that account."),
-   ("Is it official from Twitch, Kick or Amazon?", "No. DuoX TV is an independent, experimental client, not affiliated with Twitch, Kick or Amazon. Trademarks, channel names and images belong to their owners."),
-   ("How does it update?", "Inside the app, press the ↻ icon next to the language button: it checks the latest release on GitHub and downloads it; Android’s installer asks for the final confirmation."),
-   ("What data does it store?", "Everything stays on your device: there is no own server and no analytics. Twitch tokens are stored encrypted and you can disconnect each account from Accounts."),
-  ],
-  cta_h="Try it on your Fire TV", cta_p="Download the APK, install it and tell us what you would improve.",
-  foot="DuoX TV is an independent, experimental client, not affiliated with Twitch, Kick or Amazon. Trademarks, channel names and the images in the screenshots belong to their respective owners.",
-  made="Created by errorx0x", privacy="Privacy", issues="Report an issue",
-  install_h_code="Direct download link",
-  dl_code_label="Downloader code",dl_code_hint="Just type this number in Downloader and press Go.",
- ),
-}
+T = {'es': {'lang': 'es',
+        'path': '',
+        'other': 'en/',
+        'other_label': 'English',
+        'home_prefix': '',
+        'title': 'DuoX TV — Twitch y Kick para Fire TV y Android TV',
+        'desc': 'DuoX TV es una app gratuita para ver Twitch y Kick en Fire TV y Android TV: multivista de hasta 4 '
+                'canales, VOD sincronizados por voz, búsqueda con voz, chat con QR y mando en mano.',
+        'nav': [('#funciones', 'Funciones'), ('#vodsync', 'VODSYNC'), ('#instalar', 'Instalar'), ('#faq', 'Preguntas')],
+        'get': 'Descargar APK',
+        'gh': 'Ver en GitHub',
+        'eyebrow': 'Disponible en Fire TV y Android TV',
+        'h1': 'Twitch y Kick,<br><em>juntos</em> en tu tele.',
+        'sub': 'Tus canales favoritos, en un solo lugar. Twitch y Kick en Fire TV y Android TV, con hasta cuatro '
+               'directos a la vez y acceso a tus cuentas por QR.',
+        'note': 'Gratis · APK de 1,5 MB · Android 9 o posterior',
+        'strip': ['Twitch',
+                  'Kick',
+                  'Fire TV',
+                  'Android TV',
+                  'Multivista',
+                  'VOD sincronizada',
+                  'Búsqueda por voz',
+                  'Chat con QR',
+                  'Español',
+                  'English'],
+        'wn_kicker': 'Novedades 3.4.0',
+        'wn_h': 'Más imagen. Menos distracciones.',
+        'wn': [('Un Home renovado',
+                'El directo llena el fondo. Tus canales viven en un panel curvo y «Seguir viendo» te acerca a tus '
+                'últimos VOD.'),
+               ('El chat, a tu manera',
+                'Flotante sobre el vídeo o en un lateral sin taparlo. El QR se oculta a los 30 segundos y puedes '
+                'desactivarlo en Ajustes.'),
+               ('Controles más discretos',
+                'Perfil, calidad y opciones a mano, con iconos compactos que dejan al directo como protagonista.')],
+        'fh': 'Todo lo que echabas de menos en la tele',
+        'steps': [('player',
+                   'Reproductor',
+                   'El directo es el protagonista',
+                   'Cambia de canal desde el panel curvo. Consulta el perfil, ajusta la calidad y despliega los '
+                   'controles cuando los necesites.',
+                   'DuoX TV 3.4.0: directo de desst3 con panel curvo y controles compactos'),
+                  ('chat',
+                   'Chat',
+                   'La conversación, sin tapar el directo',
+                   'El modo lateral adapta el vídeo al espacio disponible. Si prefieres aprovechar toda la pantalla, '
+                   'cambia al chat flotante.',
+                   'DuoX TV con chat de Kick lateral y vídeo adaptado'),
+                  ('multiview',
+                   'Multivista',
+                   'Hasta cuatro directos a la vez',
+                   'Mezcla Twitch y Kick en la misma pantalla. Elige qué canal suena con arriba y abajo y ajusta la '
+                   'calidad de cada uno sin salir del reproductor.',
+                   'Multivista de DuoX TV con Spreen y Conterstine jugando juntos en directo')],
+        'stats': [('4', 'canales a la vez'),
+                  ('2', 'plataformas: Twitch y Kick'),
+                  ('1,5 MB', 'de APK'),
+                  ('0', 'servidores propios ni analítica')],
+        'vs': {'h': 'Mira dos streams del mismo momento, de verdad sincronizados',
+               'p': 'Cuando dos streamers juegan juntos, cada uno emite su propio punto de vista. VODSYNC pone los VOD '
+                    'lado a lado y los alinea por el audio, sin que tengas que buscar el segundo exacto.',
+               'a1': 'VOD sugeridos según JuanSGuarnizo en VODSYNC',
+               'c1': '1 · Busca el canal y elige el VOD de referencia. Las siguientes pantallas sugieren VOD del mismo '
+                     'día y con título parecido.',
+               'a2': 'JuanSGuarnizo y Farfadox en VODSYNC',
+               'c2': '2 · Abre los VOD juntos y utiliza Alinear para buscar el momento compartido. Puedes ajustar el '
+                     'desfase manualmente.',
+               'steps': [('Elige canales', 'Hasta cuatro pantallas, de Twitch o Kick.'),
+                         ('Sugerencias', 'Primero los VOD del mismo día y título parecido.'),
+                         ('Alineación por voz', 'Analiza audio corto en segundo plano y busca dónde hablan juntos.'),
+                         ('Ajuste manual', 'Si no hay voces compartidas, mueves el desfase de cada pantalla.')]},
+        'dh': '¿En qué dispositivos funciona?',
+        'devices': [('Amazon Fire TV Stick',
+                     'Modelos con Fire OS 7 u 8, basados en Android. Probado en Fire OS 7; los modelos con Vega OS no '
+                     'admiten este APK.'),
+                    ('Smart TV con Android TV',
+                     'Modelos de Sony, TCL, Hisense, Philips o Xiaomi con Android TV o Google TV basado en Android 9 o '
+                     'posterior. Comprueba el sistema de tu modelo.'),
+                    ('Cajitas Android TV',
+                     'Cajas o dongles con Android TV 9 o posterior (API 28+) que permitan instalar archivos APK.'),
+                    ('NVIDIA Shield y similares',
+                     'Requiere Android TV 9 o posterior. La calidad y el número de vídeos simultáneos dependen del '
+                     'hardware; no se ha probado cada modelo.')],
+        'ih': 'Instala DuoX en tu tele',
+        'isteps': [('Instala Downloader',
+                    'Búscalo en la Appstore de Fire TV o en Google Play de Android TV / Google TV. Permite que '
+                    'Downloader instale apps desconocidas.'),
+                   ('Escribe el código', 'Ábrelo, escribe el código 7658893 en la casilla de arriba y pulsa Ir.'),
+                   ('Instala y disfruta',
+                    'Acepta la instalación del APK. Para futuras versiones, abre Ajustes → Actualización dentro de '
+                    'DuoX.')],
+        'copy': 'Copiar',
+        'copied': 'Copiado',
+        'fq': [('¿Qué es DuoX TV?',
+                'DuoX TV es una app gratuita para Fire TV y Android TV que permite ver directos y VOD de Twitch y Kick '
+                'con el mando, con multivista de hasta cuatro canales, VOD sincronizados, búsqueda por voz y chat con '
+                'código QR. Está creada por errorx0x.'),
+               ('¿Funciona en Fire TV?',
+                'Es compatible con dispositivos basados en Android que usen Fire OS 7 u 8. Los modelos con Vega OS no '
+                'admiten este APK. La calidad y el número de directos simultáneos dependen del dispositivo.'),
+               ('¿Y en Android TV o Google TV?',
+                'Sí: requiere Android 9 o posterior. La versión 3.4.0 se comprobó en una TCL con Android 14. Puedes '
+                'descargar el mismo APK; no se ha probado cada modelo.'),
+               ('¿Puedo ver Twitch y Kick en la misma pantalla?',
+                'Sí, ese es el objetivo. La multivista mezcla canales de las dos plataformas y permite elegir cuál '
+                'suena.'),
+               ('¿Qué es la VOD sincronizada?',
+                'Reproduce varios VOD de streamers que hablaron juntos en el mismo momento. La app compara el audio en '
+                'segundo plano para alinearlos; si no encuentra voces compartidas, empieza en la hora de inicio y '
+                'puedes ajustar el desfase a mano.'),
+               ('¿Necesito una cuenta?',
+                'No para ver contenido público. Para ver tus seguidos, conecta Twitch o Kick por QR desde el móvil. En '
+                'Kick, confirma el código de seis dígitos y los seguidos se cargan automáticamente. Si usabas el '
+                'acceso web anterior, conecta Kick de nuevo una vez. La búsqueda de Twitch requiere conectar esa '
+                'cuenta.'),
+               ('¿Es oficial de Twitch, Kick o Amazon?',
+                'No. DuoX TV es un cliente independiente y experimental, no afiliado a Twitch, Kick ni Amazon. Las '
+                'marcas, nombres de canales e imágenes pertenecen a sus dueños.'),
+               ('¿Cómo se actualiza?',
+                'Abre Ajustes → Actualización. DuoX consulta la última versión publicada en GitHub y permite '
+                'descargarla; confirma la instalación cuando Android lo solicite.'),
+               ('¿Qué datos guarda?',
+                'Todo queda en tu dispositivo: no hay servidor propio ni analítica. Los tokens de Twitch se guardan '
+                'cifrados y puedes desconectar cada cuenta desde Cuentas.')],
+        'cta_h': 'Para tu Fire TV. Y tu Android TV.',
+        'cta_p': 'Descarga el APK, instálala y dinos qué mejorarías.',
+        'foot': 'DuoX TV es un cliente independiente y experimental, no afiliado a Twitch, Kick ni Amazon. Las marcas, '
+                'los nombres de canales y las imágenes de las capturas pertenecen a sus respectivos titulares.',
+        'made': 'Creada por errorx0x',
+        'privacy': 'Privacidad',
+        'issues': 'Reportar un problema',
+        'install_h_code': 'Enlace de descarga directa',
+        'dl_code_label': 'Código de Downloader',
+        'dl_code_hint': 'Escribe solo este número en Downloader y pulsa Ir.'},
+ 'en': {'lang': 'en',
+        'path': 'en/',
+        'other': '../',
+        'other_label': 'Español',
+        'home_prefix': '../',
+        'title': 'DuoX TV — Twitch and Kick for Fire TV and Android TV',
+        'desc': 'DuoX TV is a free app to watch Twitch and Kick on Fire TV and Android TV: multiview of up to 4 '
+                'channels, voice-synced VODs, voice search, QR chat and full remote control.',
+        'nav': [('#features', 'Features'), ('#vodsync', 'VODSYNC'), ('#install', 'Install'), ('#faq', 'FAQ')],
+        'get': 'Download APK',
+        'gh': 'View on GitHub',
+        'eyebrow': 'Available on Fire TV and Android TV',
+        'h1': 'Twitch and Kick,<br><em>together</em> on your TV.',
+        'sub': 'Your favorite channels, all in one place. Twitch and Kick on Fire TV and Android TV, with up to four '
+               'live streams at once and QR sign-in.',
+        'note': 'Free · 1.5 MB APK · Android 9 or later',
+        'strip': ['Twitch',
+                  'Kick',
+                  'Fire TV',
+                  'Android TV',
+                  'Multiview',
+                  'Synced VODs',
+                  'Voice search',
+                  'QR chat',
+                  'English',
+                  'Español'],
+        'wn_kicker': 'New in 3.4.0',
+        'wn_h': 'More picture. Less clutter.',
+        'wn': [('A refreshed Home',
+                'The live preview fills the background. A curved rail holds your channels, and Continue watching '
+                'brings you back to your VODs.'),
+               ('Chat your way',
+                'Float chat over the video or place it alongside without covering it. The QR disappears after 30 '
+                'seconds and can be disabled in Settings.'),
+               ('Quieter controls',
+                'Profile, quality and playback options stay within reach, with compact icons that keep the stream in '
+                'focus.')],
+        'fh': 'Everything you missed on the big screen',
+        'steps': [('player',
+                   'Player',
+                   'Let the stream take center stage',
+                   'Switch channels from the curved rail. Open the profile, set the quality and reveal playback '
+                   'controls when you need them.',
+                   'DuoX TV 3.4.0: desst3 live with curved channel rail and compact controls'),
+                  ('chat',
+                   'Chat',
+                   'Keep the conversation beside the action',
+                   'Side chat fits the video into the remaining space. Prefer a full-screen picture? Switch to '
+                   'floating chat.',
+                   'DuoX TV with Kick side chat and resized video'),
+                  ('multiview',
+                   'Multiview',
+                   'Up to four live streams at once',
+                   'Mix Twitch and Kick on the same screen. Pick which channel plays audio with up and down and set '
+                   'the quality of each one without leaving the player.',
+                   'DuoX TV multiview with Spreen and Conterstine playing together live')],
+        'stats': [('4', 'channels at once'),
+                  ('2', 'platforms: Twitch and Kick'),
+                  ('1.5 MB', 'APK size'),
+                  ('0', 'own servers or analytics')],
+        'vs': {'h': 'Watch two streams of the same moment, truly in sync',
+               'p': 'When two streamers play together, each one broadcasts their own point of view. VODSYNC puts the '
+                    'VODs side by side and aligns them by audio, so you never hunt for the exact second.',
+               'a1': 'Suggested VODs based on JuanSGuarnizo in VODSYNC',
+               'c1': '1 · Search a channel and pick the reference VOD. The next screens suggest same-day VODs with '
+                     'similar titles.',
+               'a2': 'JuanSGuarnizo and Farfadox in VODSYNC',
+               'c2': '2 · Open the VODs together and use Align to find the shared moment. You can adjust the offset '
+                     'manually.',
+               'steps': [('Pick channels', 'Up to four screens, from Twitch or Kick.'),
+                         ('Suggestions', 'Same-day VODs with similar titles come first.'),
+                         ('Voice alignment',
+                          'It analyzes short audio in the background and finds where they talk together.'),
+                         ('Manual fine-tune', "If there are no shared voices, adjust each screen's offset by hand.")]},
+        'dh': 'Which devices does it support?',
+        'devices': [('Amazon Fire TV Stick',
+                     'Models running Android-based Fire OS 7 or 8. Tested on Fire OS 7; Vega OS models cannot run this '
+                     'APK.'),
+                    ('Android TV smart TVs',
+                     'Sony, TCL, Hisense, Philips or Xiaomi models with Android TV or Google TV based on Android 9 or '
+                     'later. Check your model’s operating system.'),
+                    ('Android TV boxes',
+                     'Boxes or dongles running Android TV 9 or later (API 28+) that allow APK installation.'),
+                    ('NVIDIA Shield and similar',
+                     'Requires Android TV 9 or later. Video quality and simultaneous streams depend on the hardware; '
+                     'not every model has been tested.')],
+        'ih': 'Install DuoX on your TV',
+        'isteps': [('Get Downloader',
+                    'Find it in the Fire TV Appstore or Google Play on Android TV / Google TV. Allow Downloader to '
+                    'install unknown apps.'),
+                   ('Enter the code', 'Open it, type the code 7658893 in the box at the top and press Go.'),
+                   ('Install and enjoy',
+                    'Accept the APK installation. For future releases, open Settings → Update inside DuoX.')],
+        'copy': 'Copy',
+        'copied': 'Copied',
+        'fq': [('What is DuoX TV?',
+                'DuoX TV is a free app for Fire TV and Android TV to watch Twitch and Kick live streams and VODs with '
+                'a remote, featuring multiview of up to four channels, synced VODs, voice search and QR chat. It is '
+                'created by errorx0x.'),
+               ('Does it work on Fire TV?',
+                'It supports Android-based devices running Fire OS 7 or 8. Vega OS models cannot run this APK. Video '
+                'quality and simultaneous streams depend on your device.'),
+               ('What about Android TV or Google TV?',
+                'Yes: Android 9 or later is required. Version 3.4.0 was checked on a TCL running Android 14. Download '
+                'the same APK; not every model has been tested.'),
+               ('Can I watch Twitch and Kick on the same screen?',
+                'Yes, that is the point. Multiview mixes channels from both platforms and lets you choose which one '
+                'plays audio.'),
+               ('What are synced VODs?',
+                'It plays several VODs of streamers who talked together at the same moment. The app compares audio in '
+                'the background to align them; if it finds no shared voices it starts at the start time and you can '
+                'adjust the offset by hand.'),
+               ('Do I need an account?',
+                'Not to watch public content. Connect Twitch or Kick by QR on your phone to see your follows. For '
+                'Kick, confirm the six-digit code and followed channels load automatically. If you used the old web '
+                'sign-in, link Kick again once. Twitch channel search requires connecting that account.'),
+               ('Is it official from Twitch, Kick or Amazon?',
+                'No. DuoX TV is an independent, experimental client, not affiliated with Twitch, Kick or Amazon. '
+                'Trademarks, channel names and images belong to their owners.'),
+               ('How does it update?',
+                'Open Settings → Update. DuoX checks the latest GitHub release and lets you download it; confirm '
+                'installation when Android asks.'),
+               ('What data does it store?',
+                'Everything stays on your device: there is no own server and no analytics. Twitch tokens are stored '
+                'encrypted and you can disconnect each account from Accounts.')],
+        'cta_h': 'For your Fire TV. And your Android TV.',
+        'cta_p': 'Download the APK, install it and tell us what you would improve.',
+        'foot': 'DuoX TV is an independent, experimental client, not affiliated with Twitch, Kick or Amazon. '
+                'Trademarks, channel names and the images in the screenshots belong to their respective owners.',
+        'made': 'Created by errorx0x',
+        'privacy': 'Privacy',
+        'issues': 'Report an issue',
+        'install_h_code': 'Direct download link',
+        'dl_code_label': 'Downloader code',
+        'dl_code_hint': 'Just type this number in Downloader and press Go.'}}
 
 PAGE = r'''<!doctype html>
 <html lang="{{lang}}">
@@ -183,12 +347,9 @@ h1 em{font-style:normal;background:linear-gradient(100deg,var(--mint) 10%,var(--
 .stagewrap{perspective:1500px;margin:64px auto 0;width:min(1080px,100%)}
 .tv{position:relative;border-radius:clamp(10px,1.7vw,24px);padding:clamp(4px,.7vw,10px);background:linear-gradient(145deg,#1c2d37,#0a151c);box-shadow:0 60px 140px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.08),0 0 140px -30px rgba(163,244,207,.3)}
 .tv .screen{position:relative;aspect-ratio:16/9;border-radius:calc(clamp(10px,1.7vw,24px) - 5px);overflow:hidden;background:#000}
-.tv .screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.tv .screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
 .tv:after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.10),transparent 30%)}
-.duo{position:relative;width:100%;aspect-ratio:16/10;transform:rotateX(calc((1 - var(--p,0)) * 14deg)) scale(calc(.92 + var(--p,0) * .08));transform-origin:50% 100%;will-change:transform}
-.duo .tv{position:absolute}
-.duo .back{right:0;top:0;width:64%;z-index:1;opacity:.92;transform:translateY(calc((1 - var(--p,0)) * -18px));filter:saturate(.95)}
-.duo .front{left:0;bottom:0;width:76%;z-index:2;box-shadow:0 50px 120px -20px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.1),0 0 120px -30px rgba(163,244,207,.35)}
+.duo{width:100%;transform:translateY(calc((1 - var(--p,0)) * 16px));will-change:transform}
 /* strip */
 .strip{margin-top:90px;overflow:hidden;border-block:1px solid var(--line);padding:18px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .strip div{display:flex;gap:56px;width:max-content;animation:slide 38s linear infinite;color:var(--muted);font-size:15px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
@@ -273,8 +434,7 @@ footer p{max-width:70ch;margin:22px 0 0;font-size:13px;opacity:.85}
  <div class="cta reveal" style="--d:.24s"><a class="btn p" href="{{apk}}"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>{{get}}</a><a class="btn g" href="{{repo}}">{{gh}}</a></div>
  <p class="note reveal" style="--d:.3s">{{note}}</p>
  <div class="stagewrap reveal" style="--d:.36s"><div class="duo" id="herotv">
-  <div class="tv back"><div class="screen"><img src="{{p}}img/multiview.jpg" alt="{{hero_alt2}}" width="1600" height="900" decoding="async"></div></div>
-  <div class="tv front"><div class="screen"><img src="{{p}}img/{{hero_home}}.jpg" alt="{{hero_alt}}" width="1600" height="900" fetchpriority="high" decoding="async"></div></div>
+  <div class="tv"><div class="screen"><img src="{{p}}img/home.jpg?v=340" alt="{{hero_alt}}" width="1280" height="720" fetchpriority="high" decoding="async"></div></div>
  </div></div>
 </div></header>
 
@@ -335,7 +495,7 @@ footer p{max-width:70ch;margin:22px 0 0;font-size:13px;opacity:.85}
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const nav=$('#nav'),tv=$('#herotv'),intro=$('.intro');
-if(!('IntersectionObserver' in window)){$$('.reveal').forEach(el=>el.classList.add('in'))}
+if(!('IntersectionObserver' in window)){$$('.reveal').forEach(el=>el.classList.add('in'));nav.classList.add('shown');$('#stage img')?.classList.add('on');return}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -5% 0px'});
 $$('.reveal').forEach(el=>io.observe(el));
 let tick=false;
@@ -368,8 +528,8 @@ def build(code):
     ld_app = {
         "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "DuoX TV",
         "alternateName": ["DuoX", "DuoX TV app"], "applicationCategory": "EntertainmentApplication",
-        "operatingSystem": "Fire OS 7+, Android TV 9+", "description": d["desc"], "url": url,
-        "downloadUrl": APK, "softwareVersion": "3.2.1", "image": SITE + "img/og.jpg",
+        "operatingSystem": "Android-based Fire OS 7/8, Android TV 9+", "description": d["desc"], "url": url,
+        "downloadUrl": APK, "softwareVersion": "3.4.0", "image": SITE + "img/og.jpg",
         "inLanguage": ["es", "en"], "isAccessibleForFree": True,
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "author": {"@type": "Person", "name": "errorx0x", "url": "https://github.com/errorx0x"},
@@ -398,7 +558,7 @@ def build(code):
         "cta_h": d["cta_h"], "cta_p": d["cta_p"], "issues": d["issues"], "made": d["made"], "privacy": d["privacy"], "foot": e(d["foot"]),
         "vs_h": d["vs"]["h"], "vs_p": d["vs"]["p"], "vs_a1": html.escape(d["vs"]["a1"]), "vs_a2": html.escape(d["vs"]["a2"]), "vs_c1": e(d["vs"]["c1"]), "vs_c2": e(d["vs"]["c2"]),
         "vs_steps": "".join(f"<li><b>{e(t)}</b>{e(x)}</li>" for t, x in d["vs"]["steps"]),
-        "hero_alt": e(d["steps"][0][4]), "hero_alt2": e(d["steps"][1][4]), "hero_home": d["steps"][0][0],
+        "hero_alt": "Home de DuoX TV 3.4.0 con Carola en directo y panel curvo" if code == "es" else "DuoX TV 3.4.0 Home with Carola live and curved channel rail",
     }
     out = PAGE
     for k, v in m.items():
@@ -422,8 +582,8 @@ def build(code):
 DuoX TV (also written DuoX) is an alternative Twitch and Kick client for Amazon Fire TV Stick, Fire TV Cube and Android TV 9+. APK size is about 1.5 MB. Package: tv.duox.tv.
 
 ## Key facts
-- Platforms: Fire OS 7+ (tested), Android TV 9+ (API 28+).
-- Content: Twitch and Kick, live and VOD. Sign-in optional; Twitch via QR device code, Kick via its official web login.
+- Platforms: Android-based Fire OS 7/8 and Android TV 9+ (API 28+); Vega OS is not supported. Version 3.4.0 was tested on TCL Android 14, not on every device model.
+- Content: Twitch and Kick, live and VOD. Sign-in optional; Twitch via QR device code, Kick via QR and a six-digit confirmation code.
 - Features: multiview (up to 4), synced VOD playback aligned by audio, voice search, channel profiles with live preview, continue watching, QR chat, favorites, Spanish and English UI.
 - Privacy: no own server, no analytics; data stays on the device.
 - Price: free.
