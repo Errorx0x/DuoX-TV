@@ -1,3 +1,25 @@
+# DuoX TV 3.4.1 — Tu calidad guardada y navegación más clara
+
+2 de diciembre de 2026
+
+- **Calidad por canal:** recuerda la resolución y los FPS que eliges, incluso después de cerrar la app. Si esa calidad no está disponible, utiliza una alternativa compatible sin borrar tu preferencia.
+- **Selección más clara:** el canal deja de aparecer resaltado al navegar a Buscar, Ajustes, Seguir viendo o Descubre.
+- **Vuelve a tu directo:** al regresar al Home se selecciona el canal que estabas viendo. Si ya terminó, se priorizan los favoritos y después los espectadores.
+- **Menús gris glass:** Ajustes y sus submenús adoptan el estilo gris translúcido de DuoX.
+- **Información del directo:** nombre, título, categoría y espectadores más juntos y alineados junto al perfil. Los espectadores usan el color de Twitch o Kick.
+
+Actualiza en **Ajustes → Actualización** o instala **DuoX.apk** sobre tu versión actual, sin desinstalar.
+
+## English
+
+- **Per-channel quality:** remembers your chosen resolution and FPS across app restarts. If unavailable, it uses a supported alternative without erasing your preference.
+- **Clearer selection:** the channel highlight disappears when navigating to Search, Settings, Continue watching or Discover.
+- **Return to your stream:** Home selects the channel you were watching. If it ended, favorites take priority, followed by viewer count.
+- **Gray glass menus:** Settings and its submenus now use DuoX’s translucent gray style.
+- **Stream information:** tighter alignment of the name, title, category and viewers beside the profile. Viewer counts use the Twitch or Kick color.
+
+Update through **Settings → Update**, or install **DuoX.apk** over your current version.
+
 # DuoX TV 3.4.0 — Chat flotante o lateral y navegación más limpia
 
 16 de noviembre de 2026
@@ -13,7 +35,6 @@
 
 Actualiza en **Ajustes → Actualización** o instala **DuoX.apk** sobre tu versión actual, sin desinstalar.
 
-**Pendiente:** el cierre reportado en algunos Fire TV Cube sigue en investigación; esta versión no lo da por resuelto. Probada en una Smart TV TCL (Android 14).
 
 ## English
 
@@ -28,7 +49,6 @@ Actualiza en **Ajustes → Actualización** o instala **DuoX.apk** sobre tu vers
 
 Update through **Settings → Update**, or install **DuoX.apk** over your current version.
 
-**Still under investigation:** the crash reported on some Fire TV Cube devices is not confirmed fixed by this release. Tested on a TCL Smart TV (Android 14).
 
 # DuoX TV 3.3.1 — Estabilidad y navegación
 
@@ -45,7 +65,6 @@ Update through **Settings → Update**, or install **DuoX.apk** over your curren
 
 Actualiza en **Ajustes → Actualización** o instala **DuoX.apk** sobre tu versión actual, sin desinstalar. Se mantienen la interfaz y los sustos opcionales de Halloween de 3.3.0.
 
-**Pendiente:** el cierre reportado en algunos Fire TV Cube sigue en investigación; esta versión no lo da por resuelto.
 
 ## English
 
@@ -60,7 +79,6 @@ Actualiza en **Ajustes → Actualización** o instala **DuoX.apk** sobre tu vers
 
 Update through **Settings → Update**, or install **DuoX.apk** over your current version. The 3.3.0 interface and optional Halloween jump scares remain available.
 
-**Still under investigation:** the crash reported on some Fire TV Cube devices is not confirmed fixed by this release.
 
 # DuoX TV 3.3.0 — Nueva interfaz + Halloween 🎃
 

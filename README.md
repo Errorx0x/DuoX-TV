@@ -6,15 +6,13 @@
 
 ![DuoX TV 3.3.0: Home](https://github.com/Errorx0x/DuoX-TV/releases/download/v3.3.0/DuoX-3.3.0-Home.png)
 
-## Nuevo en 3.4.0
+## Nuevo en 3.4.1
 
-**Chat flotante o lateral:** menú pequeño y transparente junto a su icono; el chat lateral reduce el vídeo para no taparlo. QR del chat visible 30 segundos y desactivable en Ajustes → Chat.
+Calidad guardada por canal, selección más clara en Home, regreso al último directo, menús gris glass e información del canal más compacta.
 
-**Más limpio:** paneles de canales curvos y más pegados al borde, Home solo con Seguir viendo y Descubre (Offline sigue en Buscar), foco del mando más fiable y chat de Kick con configuración de conexión actualizada. Se retiran los sustos de Halloween.
+[Ver las notas de la versión 3.4.1](https://github.com/errorx0x/DuoX-TV/releases/tag/v3.4.1)
 
-[Ver las notas de la versión 3.4.0](https://github.com/errorx0x/DuoX-TV/releases/tag/v3.4.0)
-
-**English:** Floating or side chat (the video fits beside it), chat QR hides after 30 seconds and can be disabled in Settings → Chat, curved channel panels, simpler Home, steadier remote focus, updated Kick chat connection. Halloween jump scares were removed. Update from Settings → Update or install DuoX.apk over your current version.
+**English:** Per-channel quality preferences, clearer Home focus, return to your last stream, gray glass menus and compact stream information. Update from Settings → Update or install DuoX.apk over your current version.
 
 **Creado por errorx0x.** Cliente independiente para ver Twitch y Kick en Fire TV y Android TV, con navegación mediante mando.
 
@@ -30,7 +28,7 @@ Requiere Android 9/API 28 o posterior; se ha probado en Fire OS 7. Las actualiza
 
 Identificador Android: `tv.duox.tv`. Las actualizaciones deben conservar ese identificador y el certificado de firma.
 
-En **Ajustes → Actualización** puedes consultar y descargar versiones nuevas de GitHub. El engranaje de Ajustes se rellena de verde y aparece un punto verde junto a Actualización cuando hay una versión nueva. El instalador del dispositivo solicita la confirmación final y puede pedir autorizar instalaciones desde DuoX TV.
+En **Ajustes → Actualización** puedes consultar y descargar versiones nuevas de GitHub. El engranaje de Ajustes se ilumina y aparece un indicador junto a Actualización cuando hay una versión nueva. El instalador del dispositivo solicita la confirmación final y puede pedir autorizar instalaciones desde DuoX TV.
 
 ## Funciones
 
@@ -67,7 +65,7 @@ El progreso se guarda cada 10 segundos y al salir o pausar. Los VOD vistos menos
 
 ## Compilar
 
-El código fuente completo va como archivo `DuoX-3.4.0-codigo.zip` en el [release](https://github.com/errorx0x/DuoX-TV/releases/latest).
+El código fuente completo va como archivo `DuoX-3.4.1-codigo.zip` en el [release](https://github.com/errorx0x/DuoX-TV/releases/latest).
 
 Necesitas JDK 17, Android SDK 35 y Build Tools 35.0.0. Configura `ANDROID_HOME` o un `local.properties` local con `sdk.dir`.
 
