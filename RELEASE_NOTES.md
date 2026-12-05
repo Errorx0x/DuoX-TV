@@ -1,3 +1,16 @@
+# DuoX TV 3.5.0 — Directos más estables y reconexión de cuentas
+
+5 de diciembre de 2026
+
+- Si se corta internet, DuoX vuelve a intentar abrir el directo. La multivista conserva sus propios ajustes de calidad.
+- Ajustes indica cuándo debes volver a conectar Twitch o Kick. Un fallo de red permite volver a intentarlo.
+- Seguir viendo conserva el punto de reproducción y los desfases de cada vídeo en sesiones sincronizadas.
+- Mejoras de carga de los avatares del Home y banderas en el selector de español e inglés.
+
+Para actualizar en Fire TV o Android TV, abre **Ajustes → Actualización**. También puedes usar el código **7658893** en Downloader.
+
+**English** · Live streams retry after connection drops, multiview has independent quality settings, and Settings shows when to reconnect Twitch or Kick. Synced VOD history keeps each video and its offset. This release also improves avatar loading and adds flags to the language selector.
+
 # DuoX TV 3.4.1 — Tu calidad guardada y navegación más clara
 
 2 de diciembre de 2026

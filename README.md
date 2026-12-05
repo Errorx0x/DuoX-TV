@@ -6,13 +6,13 @@
 
 ![DuoX TV 3.3.0: Home](https://github.com/Errorx0x/DuoX-TV/releases/download/v3.3.0/DuoX-3.3.0-Home.png)
 
-## Nuevo en 3.4.1
+## Nuevo en 3.5.0
 
-Calidad guardada por canal, selección más clara en Home, regreso al último directo, menús gris glass e información del canal más compacta.
+Los directos se recuperan tras cortes de red, Ajustes te indica cuándo volver a conectar tus cuentas y Seguir viendo conserva los desfases en VOD sincronizados. Mejoramos la carga de avatares y añadimos banderas al selector de idioma.
 
-[Ver las notas de la versión 3.4.1](https://github.com/errorx0x/DuoX-TV/releases/tag/v3.4.1)
+[Ver las notas de la versión 3.5.0](https://github.com/Errorx0x/DuoX-TV/releases/tag/v3.5.0)
 
-**English:** Per-channel quality preferences, clearer Home focus, return to your last stream, gray glass menus and compact stream information. Update from Settings → Update or install DuoX.apk over your current version.
+**English** · Better recovery after network interruptions, clearer account reconnection, and saved offsets for synced VODs. Update from Settings → Update.
 
 **Creado por errorx0x.** Cliente independiente para ver Twitch y Kick en Fire TV y Android TV, con navegación mediante mando.
 
@@ -40,7 +40,7 @@ En **Ajustes → Actualización** puedes consultar y descargar versiones nuevas 
 - Barra de controles fina y translúcida con perfil del canal y herramientas desplegables. En multivista, el icono de audio permite cambiar de canal con arriba/abajo, uno cada vez.
 - El indicador de audio en multivista aparece al empezar y al cambiar, y se desvanece a los 3 segundos.
 - Buscador con teclado propio a la izquierda y canales reales a la derecha (Twitch y Kick), con los directos primero y los offline después. Twitch requiere la cuenta conectada; Kick es público.
-- Chat flotante (translúcido) o lateral (el vídeo se adapta), con un QR pequeño que se oculta a los 30 segundos y se puede desactivar: abre en el móvil solo el chat del canal activo (popout público de Twitch/Kick). El QR no contiene credenciales; para escribir se necesita sesión en el móvil.
+- Chat flotante (translúcido) o lateral (el vídeo se adapta), con un QR pequeño que se oculta a los 30 segundos y se puede desactivar: abre el chat de Twitch o la página del canal de Kick en el móvil. El QR no contiene credenciales; para escribir se necesita sesión en el móvil.
 - Preview del inicio en marco 16:9 sin franjas negras ni deformar el vídeo.
 - VOD con barra de tiempo, duración y desplazamiento con el mando.
 - Continuar viendo dentro del perfil de cada canal: guarda el progreso local de hasta 20 VOD de Twitch/Kick; permite continuar, empezar de nuevo o quitar un vídeo de la fila.
@@ -65,7 +65,7 @@ El progreso se guarda cada 10 segundos y al salir o pausar. Los VOD vistos menos
 
 ## Compilar
 
-El código fuente completo va como archivo `DuoX-3.4.1-codigo.zip` en el [release](https://github.com/errorx0x/DuoX-TV/releases/latest).
+El código fuente completo va como archivo `DuoX-3.5.0-codigo.zip` en el [release](https://github.com/errorx0x/DuoX-TV/releases/latest).
 
 Necesitas JDK 17, Android SDK 35 y Build Tools 35.0.0. Configura `ANDROID_HOME` o un `local.properties` local con `sdk.dir`.
 
@@ -87,7 +87,7 @@ Esta app no es oficial ni está afiliada a Twitch, Kick o Amazon. La reproducci�
 
 Cuatro directos a máxima calidad pueden exceder la memoria o capacidad de decodificación del Fire TV HD. No hay subtítulos traducidos por IA en esta versión. La compatibilidad no está certificada para todos los dispositivos.
 
-El cierre reportado en algunos Fire TV Cube sigue en investigación y no está confirmado como resuelto en 3.4.0.
+El cierre reportado en algunos Fire TV Cube sigue pendiente de verificación en ese modelo.
 
 ## Privacidad y autoría
 
