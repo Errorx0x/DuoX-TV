@@ -6,13 +6,13 @@
 
 ![DuoX TV 3.3.0: Home](https://github.com/Errorx0x/DuoX-TV/releases/download/v3.3.0/DuoX-3.3.0-Home.png)
 
-## Nuevo en 3.5.0
+## Nuevo en 3.5.1
 
-Los directos se recuperan tras cortes de red, Ajustes te indica cuándo volver a conectar tus cuentas y Seguir viendo conserva los desfases en VOD sincronizados. Mejoramos la carga de avatares y añadimos banderas al selector de idioma.
+Vuelven las grabaciones públicas de Kick. Puedes abrirlas desde el perfil de un canal y retomar las compatibles desde Seguir viendo.
 
-[Ver las notas de la versión 3.5.0](https://github.com/Errorx0x/DuoX-TV/releases/tag/v3.5.0)
+[Ver las notas de la versión 3.5.1](https://github.com/Errorx0x/DuoX-TV/releases/tag/v3.5.1)
 
-**English** · Better recovery after network interruptions, clearer account reconnection, and saved offsets for synced VODs. Update from Settings → Update.
+**English** · Watch public Kick VODs again and resume them from Continue Watching.
 
 **Creado por errorx0x.** Cliente independiente para ver Twitch y Kick en Fire TV y Android TV, con navegación mediante mando.
 
@@ -65,7 +65,7 @@ El progreso se guarda cada 10 segundos y al salir o pausar. Los VOD vistos menos
 
 ## Compilar
 
-El código fuente completo va como archivo `DuoX-3.5.0-codigo.zip` en el [release](https://github.com/errorx0x/DuoX-TV/releases/latest).
+El código fuente completo va como archivo `DuoX-3.5.1-codigo.zip` en el [release](https://github.com/errorx0x/DuoX-TV/releases/latest).
 
 Necesitas JDK 17, Android SDK 35 y Build Tools 35.0.0. Configura `ANDROID_HOME` o un `local.properties` local con `sdk.dir`.
 

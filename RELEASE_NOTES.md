@@ -1,3 +1,15 @@
+# DuoX TV 3.5.1 — Grabaciones de Kick
+
+6 de diciembre de 2026
+
+- DuoX carga las grabaciones públicas de Kick desde el catálogo actual y pide su enlace de reproducción al abrirlas.
+- Seguir viendo recupera el minuto de una grabación guardada con la versión anterior cuando Kick todavía permite identificarla.
+- Corregimos el mensaje que mencionaba Twitch si fallaba la carga del QR de Kick.
+
+Actualiza desde **Ajustes → Actualización** o con el código **7658893** en Downloader.
+
+**English** · Watch public Kick VODs again and resume matching recordings from your history. Kick QR errors now name the correct platform.
+
 # DuoX TV 3.5.0 — Directos más estables y reconexión de cuentas
 
 5 de diciembre de 2026
